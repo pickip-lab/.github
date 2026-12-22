@@ -42,6 +42,12 @@ PICKIP은 **Slack · Discord · Mattermost의 메시지를 이모지 반응으�
 
 [아키텍처 결정 기록](https://github.com/pickip-lab/pickip-backend/tree/main/docs/adr) · [백엔드 API·연동 문서](https://github.com/pickip-lab/pickip-backend#documentation) · [웹 시작 가이드](https://github.com/pickip-lab/pickip-web/blob/main/docs/onboarding.md)
 
+## 사용자 피드백으로 개선하기
+
+MVP를 실제로 사용한 사용자의 의견을 바탕으로 가입 흐름과 화면 사용성을 개선하고 있습니다. 접수한 피드백, 원인 조사, 변경 PR, 검증 결과를 함께 기록합니다.
+
+[사용자 피드백 개선 기록](https://github.com/pickip-lab/.github/tree/main/docs/user-feedback) · [1차 개선 (2026-12-22)](https://github.com/pickip-lab/.github/blob/main/docs/user-feedback/2026-12-22-round-01.md)
+
 ## 지금 사용하기
 
 - **웹** — [pickip-web.vercel.app](https://pickip-web.vercel.app/)에서 사용할 수 있습니다.
